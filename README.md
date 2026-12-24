@@ -3,8 +3,8 @@
 ### Cybersecurity | SIEM Engineering | SOAR Automation | Python
 
 📍 Brooklyn, New York  
-🎓 Cybersecurity Student | LaGuardia Community College  
-🛡️ Founder | NexaShield Group LLC
+Cybersecurity Student | LaGuardia Community College  
+Founder | NexaShield Group LLC
 
 ---
 
