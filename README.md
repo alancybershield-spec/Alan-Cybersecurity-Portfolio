@@ -16,7 +16,7 @@ detection, endpoint security engineering, and defensive
 automation.
 
 My technical background includes electronics troubleshooting,
-software development, Python programming, and cybersecurity
+software development and cybersecurity
 laboratory engineering.
 
 I am also the founder of NexaShield Group LLC, a Brooklyn-based
